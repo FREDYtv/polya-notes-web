@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#f2ede5" />
+    <meta
+      name="description"
+      content="Поля — спокойные и мощные заметки: редактор с форматированием, чек-листы, таблицы, изображения, поиск, блокноты, синхронизация и экспорт. Данные остаются в браузере."
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <title>Поля — заметки</title>
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('polya-theme');
+          if (theme !== 'dark' && theme !== 'light') {
+            theme =
+              window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+                ? 'dark'
+                : 'light';
+          }
+          document.documentElement.dataset.theme = theme;
+          document.documentElement.style.colorScheme = theme;
+        } catch (error) {
+          document.documentElement.dataset.theme = 'light';
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="/polya-notes-web/assets/index-BXveSAlQ.js"></script>
+    <link rel="modulepreload" crossorigin href="/polya-notes-web/assets/vendor-JyqVk5u-.js">
+    <link rel="modulepreload" crossorigin href="/polya-notes-web/assets/icons-cx46Y67B.js">
+    <link rel="stylesheet" crossorigin href="/polya-notes-web/assets/vendor-BZ8b0WJ7.css">
+    <link rel="stylesheet" crossorigin href="/polya-notes-web/assets/index-Bf89-wGI.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Для работы заметок «Поля» нужен включённый JavaScript.</noscript>
+  </body>
+</html>

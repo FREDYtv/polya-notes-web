@@ -1,0 +1,19 @@
+{
+  "name": "Поля — заметки",
+  "short_name": "Поля",
+  "description": "Спокойные и мощные заметки: редактор с форматированием, чек-листы, таблицы, поиск, блокноты и синхронизация с Android. Данные остаются в браузере.",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f0e8",
+  "theme_color": "#2f6b57",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
